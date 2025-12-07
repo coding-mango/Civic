@@ -1,0 +1,319 @@
+/**
+ * CivicConnect Public Styles
+ */
+
+/* Reset and Base Styles */
+.civic-public-dashboard,
+.civic-request-form,
+.civic-events-list,
+.civic-search-form {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.civic-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.civic-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    color: #fff;
+}
+
+.civic-button:active {
+    transform: translateY(0);
+}
+
+/* Cards */
+.civic-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.civic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Forms */
+.civic-form-group {
+    margin-bottom: 20px;
+}
+
+.civic-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.civic-form-group input[type="text"],
+.civic-form-group input[type="email"],
+.civic-form-group input[type="tel"],
+.civic-form-group input[type="number"],
+.civic-form-group select,
+.civic-form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.civic-form-group input:focus,
+.civic-form-group select:focus,
+.civic-form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Event Cards */
+.civic-event-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.civic-event-card:hover {
+    transform: translateY(-5px);
+}
+
+.civic-event-card .event-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.civic-event-card .event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.civic-event-card .event-content {
+    padding: 25px;
+}
+
+.civic-event-card .event-date {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.civic-event-card h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 22px;
+}
+
+.civic-event-card .event-meta {
+    display: flex;
+    gap: 15px;
+    color: #666;
+    font-size: 14px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.civic-event-card .event-link {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.civic-event-card .event-link:hover {
+    color: #764ba2;
+}
+
+/* Announcements */
+.civic-announcement {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.civic-announcement h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.civic-announcement .announcement-date {
+    color: #666;
+    font-size: 14px;
+    margin: 0 0 15px 0;
+}
+
+.civic-announcement a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Calendar */
+#civic-calendar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Map */
+#civic-map,
+#civic-map-picker {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Payment Form */
+.civic-payment-form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.civic-payment-form h3 {
+    margin: 0 0 30px 0;
+    color: #333;
+    text-align: center;
+}
+
+#card-element {
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #fff;
+}
+
+#payment-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#payment-result.success {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+#payment-result.error {
+    background: #f8d7da;
+    color: #842029;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .civic-dashboard-grid,
+    .civic-events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .civic-hero h1 {
+        font-size: 32px;
+    }
+
+    .civic-event-item {
+        flex-direction: column;
+    }
+
+    .event-thumbnail img {
+        width: 100%;
+    }
+
+    .civic-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.civic-card,
+.civic-event-card,
+.civic-announcement {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Loading Spinner */
+.civic-loading {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid rgba(102, 126, 234, 0.3);
+    border-radius: 50%;
+    border-top-color: #667eea;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Success/Error Messages */
+.civic-message {
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.civic-message.success {
+    background: #d1e7dd;
+    color: #0f5132;
+    border-left: 4px solid #0f5132;
+}
+
+.civic-message.error {
+    background: #f8d7da;
+    color: #842029;
+    border-left: 4px solid #842029;
+}
+
+.civic-message.info {
+    background: #cfe2ff;
+    color: #084298;
+    border-left: 4px solid #084298;
+}

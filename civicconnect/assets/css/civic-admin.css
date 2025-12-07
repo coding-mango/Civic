@@ -1,0 +1,337 @@
+/**
+ * CivicConnect Admin Styles
+ */
+
+/* Dashboard Stats Grid */
+.civic-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.civic-stat-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.civic-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.civic-stat-card .stat-icon {
+    font-size: 45px;
+    opacity: 0.9;
+}
+
+.civic-stat-card .stat-content h3 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.civic-stat-card .stat-content p {
+    margin: 8px 0 0 0;
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Dashboard Cards */
+.civic-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 25px;
+}
+
+.civic-card h2 {
+    margin: 0 0 25px 0;
+    color: #1d2327;
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f1;
+}
+
+/* Tables */
+.civic-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.civic-table thead th {
+    background: #f6f7f7;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #50575e;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e5e5e5;
+}
+
+.civic-table tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f1;
+    color: #2c3338;
+}
+
+.civic-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-badge.status-pending {
+    background: #fef3cd;
+    color: #856404;
+}
+
+.status-badge.status-in-progress {
+    background: #cfe2ff;
+    color: #084298;
+}
+
+.status-badge.status-completed {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.status-badge.status-closed {
+    background: #e2e3e5;
+    color: #41464b;
+}
+
+/* Quick Actions */
+.civic-quick-actions {
+    margin: 40px 0;
+}
+
+.civic-quick-actions h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #1d2327;
+}
+
+.civic-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.civic-action-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.civic-action-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+    color: #fff;
+}
+
+.civic-action-button .dashicons {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+}
+
+/* Analytics Charts */
+.civic-analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.analytics-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.analytics-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.analytics-card h2 {
+    margin: 0 0 25px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+/* Metrics */
+.metrics-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.metric-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+.metric-item:hover {
+    background: #e9ecef;
+}
+
+.metric-label {
+    color: #50575e;
+    font-weight: 500;
+}
+
+.metric-value {
+    font-weight: 700;
+    font-size: 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Settings Page */
+.civic-settings-page .nav-tab-wrapper {
+    margin: 20px 0;
+}
+
+.civic-settings-tab {
+    display: none;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-top: 20px;
+}
+
+.civic-settings-tab.active {
+    display: block;
+}
+
+.civic-settings-tab h2 {
+    margin: 0 0 25px 0;
+    font-size: 20px;
+    color: #1d2327;
+}
+
+.civic-settings-tab .form-table {
+    margin-top: 20px;
+}
+
+.civic-settings-tab .form-table th {
+    width: 220px;
+    font-weight: 600;
+}
+
+.civic-settings-tab .form-table input[type="text"],
+.civic-settings-tab .form-table input[type="email"],
+.civic-settings-tab .form-table input[type="password"],
+.civic-settings-tab .form-table textarea {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Event List */
+.civic-event-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.civic-event-list li {
+    padding: 18px;
+    border-bottom: 1px solid #f0f0f1;
+    transition: background 0.3s ease;
+}
+
+.civic-event-list li:hover {
+    background: #f9f9f9;
+}
+
+.civic-event-list li:last-child {
+    border-bottom: none;
+}
+
+.civic-event-list strong {
+    color: #1d2327;
+    font-size: 15px;
+}
+
+.civic-event-list small {
+    color: #646970;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 782px) {
+    .civic-stats-grid,
+    .civic-analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .civic-actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-card.full-width {
+        grid-column: 1;
+    }
+}
+
+/* WordPress Admin Color Scheme Integration */
+body.wp-admin {
+    background: #f0f0f1;
+}
+
+.wrap.civic-admin-dashboard,
+.wrap.civic-analytics-page,
+.wrap.civic-settings-page {
+    max-width: 1400px;
+    margin: 20px auto;
+}
+
+.wrap h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #1d2327;
+}
